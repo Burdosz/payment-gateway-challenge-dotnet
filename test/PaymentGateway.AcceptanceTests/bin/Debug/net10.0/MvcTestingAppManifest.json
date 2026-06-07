@@ -1,0 +1,5 @@
+{
+  "PaymentGateway.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/burdosz\/Repos\/payment-gateway-challenge-dotnet\/src\/PaymentGateway.Api",
+  "PaymentGateway.Payments, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/burdosz\/Repos\/payment-gateway-challenge-dotnet\/src\/PaymentGateway.Payments",
+  "PaymentGateway.Payments.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/burdosz\/Repos\/payment-gateway-challenge-dotnet\/src\/PaymentGateway.Payments.Infrastructure"
+}

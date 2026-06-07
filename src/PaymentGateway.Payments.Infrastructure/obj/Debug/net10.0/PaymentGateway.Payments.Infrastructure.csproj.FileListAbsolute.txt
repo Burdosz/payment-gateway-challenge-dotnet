@@ -1,0 +1,16 @@
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/bin/Debug/net10.0/PaymentGateway.Payments.Infrastructure.deps.json
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/bin/Debug/net10.0/PaymentGateway.Payments.Infrastructure.dll
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/bin/Debug/net10.0/PaymentGateway.Payments.Infrastructure.pdb
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/bin/Debug/net10.0/PaymentGateway.Payments.dll
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/bin/Debug/net10.0/PaymentGateway.Payments.pdb
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.csproj.AssemblyReference.cache
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.AssemblyInfoInputs.cache
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.AssemblyInfo.cs
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.sourcelink.json
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentG.DC647825.Up2Date
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.dll
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/refint/PaymentGateway.Payments.Infrastructure.dll
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/PaymentGateway.Payments.Infrastructure.pdb
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments.Infrastructure/obj/Debug/net10.0/ref/PaymentGateway.Payments.Infrastructure.dll

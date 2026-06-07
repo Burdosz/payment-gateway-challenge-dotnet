@@ -1,0 +1,12 @@
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/bin/Debug/net10.0/PaymentGateway.Payments.deps.json
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/bin/Debug/net10.0/PaymentGateway.Payments.dll
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/bin/Debug/net10.0/PaymentGateway.Payments.pdb
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/PaymentGateway.Payments.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/PaymentGateway.Payments.AssemblyInfoInputs.cache
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/PaymentGateway.Payments.AssemblyInfo.cs
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/PaymentGateway.Payments.csproj.CoreCompileInputs.cache
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/PaymentGateway.Payments.sourcelink.json
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/PaymentGateway.Payments.dll
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/refint/PaymentGateway.Payments.dll
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/PaymentGateway.Payments.pdb
+/Users/burdosz/Repos/payment-gateway-challenge-dotnet/src/PaymentGateway.Payments/obj/Debug/net10.0/ref/PaymentGateway.Payments.dll
